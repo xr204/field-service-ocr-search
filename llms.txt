@@ -1,0 +1,19 @@
+# field-service-ocr-search
+
+> A typed Node service that turns scanned field-service work orders into searchable text and follow-up decisions.
+
+## What this repository proves
+
+User outcome: A concrete work-order OCR and retrieval workflow with a tested follow-up decision.
+Use case: field-service OCR search
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseURL: BASE_URL`
+
+Infrai capabilities used: pdf.ocr, vector.query
+Runnable entry points: see README.md
+Verification sources: `src/field_service.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
